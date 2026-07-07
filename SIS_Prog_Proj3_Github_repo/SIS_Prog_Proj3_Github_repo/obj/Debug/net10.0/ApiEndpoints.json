@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "GithubRxAkka.Controllers.GithubController",
+    "Method": "Get",
+    "RelativePath": "Github",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "language",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

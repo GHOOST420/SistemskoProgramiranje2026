@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GHOOS\\source\\repos\\FrontSisProg3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A97BA99-CF1E-4AE3-536E-C014BDDE6797}|FrontSisProg3\\frontsisprog3.esproj|c:\\users\\ghoos\\source\\repos\\frontsisprog3\\frontsisprog3\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2A97BA99-CF1E-4AE3-536E-C014BDDE6797}|FrontSisProg3\\frontsisprog3.esproj|solutionrelative:frontsisprog3\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A97BA99-CF1E-4AE3-536E-C014BDDE6797}|FrontSisProg3\\frontsisprog3.esproj|c:\\users\\ghoos\\source\\repos\\frontsisprog3\\frontsisprog3\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2A97BA99-CF1E-4AE3-536E-C014BDDE6797}|FrontSisProg3\\frontsisprog3.esproj|solutionrelative:frontsisprog3\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A97BA99-CF1E-4AE3-536E-C014BDDE6797}|FrontSisProg3\\frontsisprog3.esproj|c:\\users\\ghoos\\source\\repos\\frontsisprog3\\frontsisprog3\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2A97BA99-CF1E-4AE3-536E-C014BDDE6797}|FrontSisProg3\\frontsisprog3.esproj|solutionrelative:frontsisprog3\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.css",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\FrontSisProg3\\frontsisprog3\\src\\App.css",
+              "RelativeDocumentMoniker": "frontsisprog3\\src\\App.css",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\FrontSisProg3\\frontsisprog3\\src\\App.css",
+              "RelativeToolTip": "frontsisprog3\\src\\App.css",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-07T21:30:11.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\FrontSisProg3\\frontsisprog3\\src\\main.jsx",
+              "RelativeDocumentMoniker": "frontsisprog3\\src\\main.jsx",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\FrontSisProg3\\frontsisprog3\\src\\main.jsx",
+              "RelativeToolTip": "frontsisprog3\\src\\main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-07-07T21:29:39.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\FrontSisProg3\\frontsisprog3\\src\\App.jsx",
+              "RelativeDocumentMoniker": "frontsisprog3\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\FrontSisProg3\\frontsisprog3\\src\\App.jsx",
+              "RelativeToolTip": "frontsisprog3\\src\\App.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-07-07T21:29:34.317Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

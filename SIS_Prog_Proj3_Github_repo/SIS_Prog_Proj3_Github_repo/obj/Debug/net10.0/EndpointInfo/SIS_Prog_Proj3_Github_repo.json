@@ -1,0 +1,36 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "SIS_Prog_Proj3_Github_repo",
+    "version": "1.0"
+  },
+  "paths": {
+    "/Github": {
+      "get": {
+        "tags": [
+          "Github"
+        ],
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { },
+  "tags": [
+    {
+      "name": "Github"
+    }
+  ]
+}

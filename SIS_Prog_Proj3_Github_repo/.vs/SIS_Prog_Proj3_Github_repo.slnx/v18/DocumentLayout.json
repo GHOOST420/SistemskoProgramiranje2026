@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\actors\\languageactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\actors\\languageactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\actors\\repositoryactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\actors\\repositoryactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\actors\\supervisoractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\actors\\supervisoractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\controller\\githubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\controller\\githubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\messages\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\messages\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\models\\authorstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\models\\authorstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\models\\commitmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\models\\commitmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\models\\repositorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\models\\repositorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\services\\githubapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\services\\githubapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\services\\githubrxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\services\\githubrxservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|c:\\users\\ghoos\\source\\repos\\sis_prog_proj3_github_repo\\sis_prog_proj3_github_repo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73171FC0-DFCF-47B1-EA2D-ED8191EE8DE0}|SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo.csproj|solutionrelative:sis_prog_proj3_github_repo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LanguageActor.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Actors\\LanguageActor.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Actors\\LanguageActor.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Actors\\LanguageActor.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Actors\\LanguageActor.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:52:32.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RepositoryActor.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Actors\\RepositoryActor.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Actors\\RepositoryActor.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Actors\\RepositoryActor.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Actors\\RepositoryActor.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:52:26.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SupervisorActor.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Actors\\SupervisorActor.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Actors\\SupervisorActor.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Actors\\SupervisorActor.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Actors\\SupervisorActor.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:52:22.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GitHubController.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Controller\\GitHubController.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Controller\\GitHubController.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Controller\\GitHubController.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Controller\\GitHubController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:52:17.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Messages.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Messages\\Messages.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Messages\\Messages.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Messages\\Messages.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Messages\\Messages.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:52:09.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthorStats.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Models\\AuthorStats.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Models\\AuthorStats.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Models\\AuthorStats.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Models\\AuthorStats.cs",
+              "ViewState": "AgIAAAgAAABgZmZmZmYowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:52:06.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommitModel.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Models\\CommitModel.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Models\\CommitModel.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Models\\CommitModel.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Models\\CommitModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:52:02.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RepositoryModel.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Models\\RepositoryModel.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Models\\RepositoryModel.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Models\\RepositoryModel.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Models\\RepositoryModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:50:59.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GitHubApi.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Services\\GitHubApi.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Services\\GitHubApi.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Services\\GitHubApi.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Services\\GitHubApi.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:50:48.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GithubRxService.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Services\\GithubRxService.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Services\\GithubRxService.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Services\\GithubRxService.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Services\\GithubRxService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:50:43.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Program.cs",
+              "RelativeDocumentMoniker": "SIS_Prog_Proj3_Github_repo\\Program.cs",
+              "ToolTip": "C:\\Users\\GHOOS\\source\\repos\\SIS_Prog_Proj3_Github_repo\\SIS_Prog_Proj3_Github_repo\\Program.cs",
+              "RelativeToolTip": "SIS_Prog_Proj3_Github_repo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:05:24.127Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
